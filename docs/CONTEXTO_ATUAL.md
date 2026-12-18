@@ -2,15 +2,17 @@
 
 Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou decisão.
 
-Última atualização: 16/12/2026
+Última atualização: 17/12/2026
 
 ## Produto
 - **Fase 1 (atual):** simulador de Monte Carlo para traders.
 - **Fase 2 (futura):** diário de trades que alimenta o simulador.
 
 ## Estado
-- Fase 1, fundação. Ainda não há código de aplicação.
-- Repositório, CI e deploy: a configurar (ver `SETUP_GITHUB.md`).
+- Fundação no GitHub e Issues criadas.
+- Setup (Issue "Setup do projeto"): app FastAPI com `/health`, configuração por ambiente,
+  headers de segurança, CORS restrito e erro 500 genérico, com testes.
+- Deploy no Render: **pendente de confirmação** (registrar a URL aqui).
 
 ## Stack proposta
 | Camada | Escolha |
@@ -28,6 +30,7 @@ Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou 
 `web` chama `domain` e `persistence`. `domain` não importa nenhum dos dois.
 
 ## Decisões
+- Sem `APP_ENV`, a aplicação assume produção; `/docs` só em desenvolvimento.
 - Um único serviço no Render entrega páginas e API (mesma origem).
 - HTML renderizado no servidor, para indexação.
 - Sem ORM na Fase 1.
@@ -47,4 +50,5 @@ Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou 
 - Texto jurídico de Privacidade e Termos (revisar antes de publicar).
 
 ## Próximo passo
-Issue 1: setup e primeiro deploy.
+1. Concluir o deploy e conferir `/health` na URL pública.
+2. Issue "Motor matemático de Monte Carlo": definir antes se o risco por trade é valor fixo ou % do capital.
