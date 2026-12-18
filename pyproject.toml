@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "site-trader"
+name = "trader-antifragil"
 version = "0.1.0"
 description = "Simulador de Monte Carlo para traders e, futuramente, Diário de Trades"
 readme = "README.md"

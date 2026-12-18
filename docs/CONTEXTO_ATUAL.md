@@ -1,4 +1,4 @@
-# Contexto atual — Site Trader
+# Contexto atual — Trader Antifragil
 
 Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou decisão.
 
@@ -12,7 +12,7 @@ Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou 
 - Fundação no GitHub e Issues criadas.
 - Setup (Issue "Setup do projeto"): app FastAPI com `/health`, configuração por ambiente,
   headers de segurança, CORS restrito e erro 500 genérico, com testes.
-- Deploy no Render: **pendente de confirmação** (registrar a URL aqui).
+- - Deploy no Render: https://trader-antifragil.onrender.com (`/health` validado em 18/12/2026).
 
 ## Stack proposta
 | Camada | Escolha |
@@ -50,5 +50,5 @@ Documento mestre do estado do projeto. Atualizar em todo PR que mudar estado ou 
 - Texto jurídico de Privacidade e Termos (revisar antes de publicar).
 
 ## Próximo passo
-1. Concluir o deploy e conferir `/health` na URL pública.
+1. Ativar a proteção da `main` (ruleset) exigindo o check `quality`.
 2. Issue "Motor matemático de Monte Carlo": definir antes se o risco por trade é valor fixo ou % do capital.

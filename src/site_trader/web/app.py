@@ -28,7 +28,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     production = settings.is_production
 
     app = FastAPI(
-        title="Site Trader",
+        title="Trader Antifragil",
         # A documentação interativa só existe em desenvolvimento.
         docs_url=None if production else "/docs",
         redoc_url=None if production else "/redoc",
