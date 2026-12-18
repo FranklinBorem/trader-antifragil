@@ -1,4 +1,4 @@
-# Site Trader
+# Trader Antifragil
 
 Simulador de Monte Carlo para traders (Fase 1) e Diário de Trades (Fase 2).
 
